@@ -5,7 +5,7 @@
 *"The Personal Inflation Gap: Constructing a Household-Level Healthcare Price Index for India"*
 Anurag Sourav | Independent Researcher (MBA Student) | Working Paper, June 2026
 
-> SSRN Link: *[Add your SSRN link here once uploaded]*
+> SSRN Link: *[]*
 
 ---
 
